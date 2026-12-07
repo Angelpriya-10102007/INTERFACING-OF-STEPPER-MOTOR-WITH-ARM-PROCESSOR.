@@ -9,7 +9,7 @@ HARDWARE: ARM LPC 1768 STEPPER MOTOR.
 SOFTWARE: KEIL MICRO VISION 4.0 IDE
 
 # PROCEDURE
-  Open the Keil software and select the New uvision project from Project Menu as shown below.
+  **Open the Keil software and select the New uvision project from Project Menu as shown below.
   Browse to your project folder and provide the project name and click on save.
   Once the project is saved a new pop up “Select Device for Target” opens, Select the controller
   (NXP:    LPC1768) from NXP (founded by philips) and click on OK.
@@ -29,7 +29,7 @@ SOFTWARE: KEIL MICRO VISION 4.0 IDE
   -output filename.bin
   .Bin file is generated after a rebuild.
   Check the project folder for the generated .Bin file.
- ADD FILES: Target1: Source group1: Startuplpc17xx.s, main.c (t), delay.c (t), systemlpc17xx.c (t), gpio.c (t) Header: Delay.h, stdutils.h, gpioi.h
+ ADD FILES: Target1: Source group1: Startuplpc17xx.s, main.c (t), delay.c (t), systemlpc17xx.c (t), gpio.c (t) Header: Delay.h, stdutils.h, gpioi.h**
 
 # PIN DIAGRAM:
 <img width="391" height="276" alt="image" src="https://github.com/user-attachments/assets/93e037cf-6493-4d4b-aba8-4d38c2555934" />
