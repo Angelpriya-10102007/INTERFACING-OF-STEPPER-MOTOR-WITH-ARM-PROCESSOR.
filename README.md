@@ -90,7 +90,8 @@ SOFTWARE: KEIL MICRO VISION 4.0 IDE
     }
     }
   # OUTPUT:
-  <img width="543" height="606" alt="image" src="https://github.com/user-attachments/assets/7021ed72-e27b-412c-9031-0a8b8b934cda" />
+  <img width="543" height="606" alt="image" src="https://github.com/user-attachments/assets/1dcb5f3d-bd81-47b1-b1c1-bde6d489f463" />
+
 # RESULT:
 Thus interfacing STEPPER MOTOR with ARM processor LPC1768 is verified.
 
